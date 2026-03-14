@@ -1,0 +1,8 @@
+A Simple Netflix Eureka Client as Producer application:
+Programs:
+* SpringBootEurekaClientApplication18Application.java
+* OrderController.java
+Notes:
+
+Output:
+http://localhost:8080/SpringBootEurekaClientApplication18/SpringBootEurekaClientApplication19/order/orderDetails
